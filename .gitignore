@@ -1,0 +1,35 @@
+# Device dumps (may contain sensitive identifiers)
+device-intel/dumps/
+*.img
+*.bin
+*.img.xz
+*.zip
+*.tar
+*.tar.gz
+
+# Keys (never commit)
+keys/
+*.pem
+*.pk8
+*.x509.pem
+*.jks
+*.keystore
+allowed_signers
+
+# Build outputs
+out/
+build/
+dist/
+ccache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+log.txt
+dmesg.txt
+stock_buildprop.txt
